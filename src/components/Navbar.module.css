@@ -1,0 +1,47 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #30c0a3;
+  color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.link {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+}
+.logoImage {
+  border-radius: 200px;
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+.logoImage:hover {
+  transform: scale(1.05);
+}
+.link li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+.link li a:hover {
+  color: #61dafb;
+}
+.carritoIcon {
+  display: flex;
+  align-items: center;
+  gap: 0.5;
+  cursor: pointer;
+}
